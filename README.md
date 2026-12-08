@@ -2,7 +2,6 @@
 
 **M2 Embedded Systems student (Master ESET) @ Université Savoie Mont Blanc** · Aix-les-Bains, France
 
-🔎 **Looking for a 6-month end-of-studies internship in embedded systems / electronics, starting February 2027.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-waddahtrimech-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/waddahtrimech/)
 
