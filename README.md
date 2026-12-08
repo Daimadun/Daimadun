@@ -41,10 +41,9 @@
 ## 💼 Experience
 
 - **Portalp** – Internship: laser distance sensor benchmark and integration into the LOTAP test system
-- **KBE Elektrotechnik S.C.S** – Internship
 
 ---
 
 ## 🌍 Languages
 
-French · Arabic · English · German
+French · Arabic · English · Italian
